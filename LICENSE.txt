@@ -1,0 +1,24 @@
+ZeroArc's licence
+Copyright (c) 2026 CODE-016. All rights reserved.
+
+You may
+  - use ZeroArc for free, on as many PCs as you like
+  - stream it, make videos of it and play tournaments with it
+  - share the link: https://zeroarc.pages.dev
+
+You may not
+  - sell ZeroArc or take money for it
+  - put it on other websites, or pass on a changed ZeroArc
+  - use its name or logo for something else
+  - use it to cheat in games or to make hacks
+
+If you break these rules, you may no longer use ZeroArc.
+
+Parts of ZeroArc were made by others. They keep their own licences, and those count for these parts instead of this text: see
+THIRD-PARTY.txt and the folder "licenses" where you installed ZeroArc. If one of them asks for more freedom, for example to
+change ZeroArc on your own PC so that it works with another version of such a part, you have that freedom.
+
+ZeroArc comes as it is, without a guarantee. As far as the law allows it, CODE-016 isn't liable for damage that comes from
+using it.
+
+Questions: zeroarcgg@gmail.com
