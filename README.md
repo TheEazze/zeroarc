@@ -1,6 +1,6 @@
 # ZeroArc
 
-[![ZeroArc](share.png)](https://zeroarc.pages.dev)
+[![ZeroArc](share.jpg)](https://zeroarc.pages.dev)
 
 ZeroArc runs Android games on Windows 10 and 11. It's free, and it's made by CODE-016. What you may do with it is in its [licence](LICENSE.txt).
 
